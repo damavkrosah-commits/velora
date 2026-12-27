@@ -75,3 +75,14 @@ section{padding:72px 7%}
 .js .reveal.visible article:nth-child(3){animation-delay:.4s}
 @keyframes rise{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}
 }
+
+/* Calmer layout: black and red Craft section, smaller pictures */
+section{padding-top:88px;padding-bottom:88px}
+.craft{background:radial-gradient(circle at 22% 50%,var(--wine),var(--black) 65%);grid-template-columns:minmax(0,340px) minmax(0,480px);justify-content:center;gap:72px}
+.grid{max-width:920px;margin:0 auto}
+#collection{text-align:center}
+@media(max-width:800px){
+.craft{grid-template-columns:minmax(0,260px);gap:32px}
+.grid{max-width:300px}
+section{padding-top:64px;padding-bottom:64px}
+}
