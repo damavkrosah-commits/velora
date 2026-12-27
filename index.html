@@ -8,6 +8,8 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=DM+Sans:wght@300;400;500&display=swap">
 <link rel="stylesheet" href="style.css">
 <script src="script.js" defer></script>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"}}</script>
+<script type="module" src="bottle.js"></script>
 </head>
 <body>
 <header>
@@ -23,7 +25,10 @@
 <p>A fragrance composed to linger in memory long after you have left the room.</p>
 <a class="button" href="#collection">Explore Collection</a>
 </div>
+<div class="stage">
 <img class="hero-photo" src="VELORA/images/perfume.png" width="1254" height="1254" alt="VELORA perfume in a deep red glass bottle with a gold cap">
+<p class="hint">Drag to rotate</p>
+</div>
 </section>
 
 <section id="collection">
