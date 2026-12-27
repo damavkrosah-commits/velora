@@ -125,3 +125,11 @@ select,.p-buy input{display:block;width:100%;padding:10px;background:var(--char)
 .p-notes p{font-size:1rem;line-height:1.4;margin-top:12px}
 .p-buy{grid-column:1/-1;padding:20px 8px 0}
 }
+
+/* Bottle and scent notes as one picture */
+.product{column-gap:0}
+.product::before{content:"";grid-column:1/3;grid-row:1;background:radial-gradient(ellipse at 35% 50%,var(--wine),#0d0608 75%);border:1px solid #b89a6a33}
+.p-photo{grid-column:1;grid-row:1;background:none;position:relative}
+.p-notes{grid-column:2;grid-row:1;background:none;position:relative}
+.p-buy{padding-left:24px}
+@media(max-width:900px){.p-buy{grid-column:1/-1;grid-row:2;padding-left:8px}}
