@@ -86,3 +86,7 @@ section{padding-top:88px;padding-bottom:88px}
 .grid{max-width:300px}
 section{padding-top:64px;padding-bottom:64px}
 }
+
+/* Craft bottle without a background */
+.craft .detail{background:none;aspect-ratio:auto;overflow:visible}
+.craft .detail img{transform:none;object-fit:contain;height:auto;max-height:440px;filter:drop-shadow(0 24px 30px #000c)}
