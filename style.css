@@ -98,3 +98,16 @@ section{padding-top:64px;padding-bottom:64px}
 .craft .stage.ready .hint{display:block}
 @media(min-width:801px){.craft{grid-template-columns:minmax(0,500px) minmax(0,480px)}}
 .craft .stage .hint{text-align:center;font-size:.65rem;letter-spacing:.3em;text-transform:uppercase}
+
+/* Product sections */
+.product{display:grid;grid-template-columns:1fr 1fr 1fr;gap:24px;align-items:stretch;padding-left:5%;padding-right:5%;border-top:1px solid #b89a6a26}
+.p-photo,.p-notes{display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;min-height:460px;padding:24px;background:radial-gradient(circle,var(--wine),#0d0608 75%)}
+.p-photo img{max-height:400px;object-fit:contain}
+.p-notes h2{font-size:2rem}
+.p-notes p{margin-top:18px;color:var(--ivory);font:1.3rem var(--serif)}
+.p-notes small{display:block;margin:0}
+.p-buy{align-self:center;padding:0 8px}
+.p-price{color:var(--ivory);font:2rem var(--serif);margin-top:8px}
+select,.p-buy input{display:block;width:100%;padding:10px;background:var(--char);border:1px solid #b89a6a66;color:var(--ivory);font:inherit}
+.p-buy .button{width:100%;margin-top:20px}
+@media(max-width:900px){.product{grid-template-columns:1fr}}

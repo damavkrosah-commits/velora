@@ -34,3 +34,22 @@ form.addEventListener('submit', event => {
   event.preventDefault();
   form.querySelector('.note').textContent = 'Your message looks complete. This is a demonstration, so it was not sent.';
 });
+
+// Product sections: price updates and demo bag
+document.querySelectorAll('.product').forEach(product => {
+  const price = product.querySelector('.p-price');
+  const size = product.querySelector('select');
+  const quantity = product.querySelector('input');
+  const note = product.querySelector('.note');
+  const count = () => Math.min(10, Math.max(1, Math.round(quantity.value) || 1));
+  const update = () => {
+    price.textContent = '$' + (Number(price.dataset.base) + Number(size.value)) * count();
+    note.textContent = '';
+  };
+  size.addEventListener('change', update);
+  quantity.addEventListener('input', update);
+  quantity.addEventListener('change', () => { quantity.value = count(); });
+  product.querySelector('button').addEventListener('click', () => {
+    note.textContent = 'Demo only: nothing was ordered or charged.';
+  });
+});
