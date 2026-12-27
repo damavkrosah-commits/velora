@@ -111,3 +111,7 @@ section{padding-top:64px;padding-bottom:64px}
 select,.p-buy input{display:block;width:100%;padding:10px;background:var(--char);border:1px solid #b89a6a66;color:var(--ivory);font:inherit}
 .p-buy .button{width:100%;margin-top:20px}
 @media(max-width:900px){.product{grid-template-columns:1fr}}
+
+/* Product sections appear only after View details is clicked */
+.product:not(:target){display:none}
+.js .product.reveal{opacity:1;transform:none}
