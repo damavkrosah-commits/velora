@@ -90,3 +90,11 @@ section{padding-top:64px;padding-bottom:64px}
 /* Craft bottle without a background */
 .craft .detail{background:none;aspect-ratio:auto;overflow:visible}
 .craft .detail img{transform:none;object-fit:contain;height:auto;max-height:440px;filter:drop-shadow(0 24px 30px #000c)}
+
+/* 3D bottle in The Craft: 500 x 900 px, scales down on small screens */
+.craft .stage{width:100%;max-width:500px;height:auto;aspect-ratio:5/9;margin:0 auto}
+.craft .stage .hero-photo{width:100%;height:100%;object-fit:contain;-webkit-mask-image:none;mask-image:none}
+.craft .stage .hint{display:none;max-width:none}
+.craft .stage.ready .hint{display:block}
+@media(min-width:801px){.craft{grid-template-columns:minmax(0,500px) minmax(0,480px)}}
+.craft .stage .hint{text-align:center;font-size:.65rem;letter-spacing:.3em;text-transform:uppercase}

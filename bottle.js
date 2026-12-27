@@ -1,10 +1,11 @@
 import * as THREE from 'three';
 import { RoundedBoxGeometry } from 'three/addons/geometries/RoundedBoxGeometry.js';
 
-const stage = document.querySelector('.stage');
-try { build(); } catch (error) { console.warn('3D unavailable, showing photo', error); }
+document.querySelectorAll('.stage').forEach(stage => {
+  try { build(stage); } catch (error) { console.warn('3D unavailable, showing photo', error); }
+});
 
-function build() {
+function build(stage) {
   const renderer = new THREE.WebGLRenderer({ antialias: true });
   renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
   renderer.toneMapping = THREE.ACESFilmicToneMapping;
